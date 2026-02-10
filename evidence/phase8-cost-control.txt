@@ -1,0 +1,16 @@
+Phase 8 – Cost Control & Cleanup
+
+Objective:
+Minimize Azure costs while preserving project artifacts.
+
+Actions Performed:
+- Deallocated all VMs to stop compute charges
+- Preserved infrastructure code and evidence in GitHub
+- Terraform destroy available for full teardown
+
+Validation:
+- VM power state confirmed as Deallocated
+- No ongoing compute charges
+
+Result:
+Project completed with near-zero ongoing cost.

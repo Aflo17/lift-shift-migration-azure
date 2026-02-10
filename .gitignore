@@ -1,0 +1,24 @@
+# Terraform
+**/.terraform/*
+**/.terraform.lock.hcl.bak
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# tfvars (often contains sensitive values)
+*.tfvars
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI / logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

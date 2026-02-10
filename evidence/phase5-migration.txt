@@ -1,0 +1,20 @@
+Phase 5 – Database Migration (Lift & Shift)
+
+Objective:
+Migrate application database from source to target without modification.
+
+Actions Performed:
+- Created PostgreSQL database (appdb) and user (appuser) on source
+- Seeded application data
+- Created database dump using pg_dump (custom format)
+- Transferred dump securely via jumpbox (ProxyJump)
+- Restored database on target using pg_restore
+- Validated schema and data integrity
+
+Validation:
+- Source DB record count: 2
+- Target DB record count: 2
+- Table structure identical post-restore
+
+Result:
+Database successfully migrated with no data loss.

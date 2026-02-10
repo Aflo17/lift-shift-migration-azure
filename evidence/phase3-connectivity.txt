@@ -1,0 +1,18 @@
+Phase 3 – Connectivity & Access
+
+Objective:
+Enable secure connectivity between source and target environments.
+
+Actions Performed:
+- Configured bidirectional VNet peering between source and target VNets
+- Verified routing across address spaces
+- Hardened NSGs to allow SSH only from management subnet
+
+Validation:
+- SSH connectivity verified:
+  - Local → Jumpbox
+  - Local → Private VMs (via ProxyJump)
+- Ping and SSH successful across VNets
+
+Result:
+Secure, controlled connectivity established between all tiers.

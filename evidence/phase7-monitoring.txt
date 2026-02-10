@@ -1,0 +1,10 @@
+Phase 7 - Monitoring Proof
+
+1) Azure Monitor Agent installed:
+az vm extension list --resource-group rg-liftshift --vm-name vm-liftshift-target-web --output table
+
+Result:
+AzureMonitorLinuxAgent | Succeeded | Microsoft.Azure.Monitor | 1.0 | True
+
+2) Metric alert created:
+alert-liftshift-cpu-high exists in Azure Monitor -> Alert rules

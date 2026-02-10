@@ -1,0 +1,17 @@
+Phase 4 – Environment Validation
+
+Objective:
+Confirm baseline functionality before migration.
+
+Actions Performed:
+- Installed and verified Nginx on source and target web servers
+- Verified PostgreSQL service running on source and target DB servers
+- Tested intra-tier communication
+
+Validation:
+- curl http://localhost returned HTTP 200 on web servers
+- PostgreSQL service active and listening
+- SSH access confirmed across all tiers
+
+Result:
+Both environments confirmed healthy and ready for application workload.

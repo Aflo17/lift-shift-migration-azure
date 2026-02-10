@@ -1,0 +1,21 @@
+Phase 6 – Cutover
+
+Objective:
+Transition production workload from source to target environment.
+
+Actions Performed:
+- Declared Target Web + Target DB as production endpoints
+- Validated application behavior post-migration
+- (Optional) Source services stopped to simulate retirement
+
+Validation:
+- Target Web → Target DB query successful
+- Record count matched source
+- No rollback required
+
+Rollback Plan:
+- Restart source web and database services if validation failed
+- Rollback plan documented but not executed
+
+Result:
+Cutover completed successfully with no rollback required.

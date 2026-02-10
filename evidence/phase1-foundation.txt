@@ -1,0 +1,24 @@
+Phase 1 – Foundation & Networking
+
+Objective:
+Establish isolated source and target environments to simulate an on-prem to Azure migration.
+
+Actions Performed:
+- Created Azure resource group (rg-liftshift)
+- Deployed two VNets:
+  - Source VNet (10.10.0.0/16)
+  - Target VNet (10.20.0.0/16)
+- Created subnets for:
+  - Web
+  - Database
+  - Management
+- Applied Network Security Groups (NSGs) per subnet
+- Enforced least-privilege inbound rules (SSH only from mgmt subnet)
+
+Validation:
+- Terraform plan/apply completed successfully
+- Subnets and NSGs visible in Azure Portal
+- No public access to private subnets
+
+Result:
+Foundation network topology successfully deployed and ready for compute workloads.

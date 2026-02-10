@@ -1,0 +1,23 @@
+Phase 2 – Compute Deployment
+
+Objective:
+Deploy source and target compute resources to represent pre- and post-migration environments.
+
+Actions Performed:
+- Deployed Linux VMs using Terraform:
+  - Jumpbox (public access)
+  - Source Web VM
+  - Source DB VM
+  - Target Web VM
+  - Target DB VM
+- Injected SSH public key for secure access
+- Used cost-effective VM sizes (Standard_F1s / B-series)
+- Configured cloud-init for base OS readiness
+
+Validation:
+- Terraform outputs returned private IPs for all VMs
+- Jumpbox accessible via SSH
+- Private VMs reachable via jumpbox (ProxyJump)
+
+Result:
+Compute layer deployed successfully in both source and target environments.
